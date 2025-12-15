@@ -1,0 +1,34 @@
+const COLS = 10;
+const ROWS = 20;
+const BLOCK_SIZE = 30; // 픽셀 크기
+
+let board = Array.from({ length: ROWS }, () => Array(COLS).fill(0));
+let currentPiece; // 현재 블록 객체
+
+// 1. 캔버스 설정
+const canvas = document.getElementById('tetris-board');
+const ctx = canvas.getContext('2d');
+
+// 2. 게임 루프 (예시)
+let lastTime = 0;
+const dropInterval = 1000; // 1초마다 블록이 떨어짐
+
+function gameLoop(time = 0) {
+    const deltaTime = time - lastTime;
+    lastTime = time;
+
+    // 블록 자동 하강 로직 (일정 시간마다 moveDown 호출)
+    // ...
+
+    // draw() 호출
+    // ...
+    requestAnimationFrame(gameLoop);
+}
+
+// 3. 버튼 이벤트 리스너 연결
+document.getElementById('left').addEventListener('click', () => {
+    // isValidMove를 확인 후 블록 왼쪽으로 이동
+});
+
+document.getElementById('rotate').addEventListener('click', () => {
+    // 블록 회전 로직});
